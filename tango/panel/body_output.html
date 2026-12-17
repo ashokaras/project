@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tango output</title>
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none}
+  canvas{display:block;height:100vh;width:55vh;margin:0 auto}
+</style></head>
+<body><canvas id="vid" width="704" height="1280"></canvas>
+<script src="/body_player.js"></script>
+<script>window.player = tangoPlayer(document.getElementById('vid'), '/frame');</script>
+</body></html>

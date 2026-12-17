@@ -1,0 +1,212 @@
+[
+ {
+  "no": 1,
+  "outfit": "Black lace-up corset dress",
+  "file": "01_blk_corset_a.png",
+  "whole_picture": "logs/body/start/r5_blk_corset_s9000_jw.png",
+  "note": "thin bracelet"
+ },
+ {
+  "no": 2,
+  "outfit": "Black lace-up corset dress (second angle)",
+  "file": "02_blk_corset_b.png",
+  "whole_picture": "logs/body/start/r6_blk_corset_s9010_jw.png",
+  "note": "thin bracelet"
+ },
+ {
+  "no": 3,
+  "outfit": "Black satin bralette + slit mini skirt",
+  "file": "03_blk_bralette.png",
+  "whole_picture": "logs/body/start/r5_blk_bralette_s9000_jw.png",
+  "note": "no bracelet; gold waist chain"
+ },
+ {
+  "no": 4,
+  "outfit": "Black bralette, sheer shirt, satin shorts",
+  "file": "04_blk_sheer_a.png",
+  "whole_picture": "logs/body/start/r5_blk_sheer_s9000_jwb.png",
+  "note": "thin bracelet"
+ },
+ {
+  "no": 5,
+  "outfit": "Black bralette, sheer shirt, satin shorts (second)",
+  "file": "05_blk_sheer_b.png",
+  "whole_picture": "logs/body/start/r6_blk_sheer_s9010_jw.png",
+  "note": "thin bracelet"
+ },
+ {
+  "no": 6,
+  "outfit": "Sheer black saree, strappy blouse",
+  "file": "06_blk_saree_a.png",
+  "whole_picture": "logs/body/start/r5_blk_sareesheer_s9000_jw.png",
+  "note": "thin bracelet"
+ },
+ {
+  "no": 7,
+  "outfit": "Sheer black saree, strappy blouse (second)",
+  "file": "07_blk_saree_b.png",
+  "whole_picture": "logs/body/start/r6_blk_sareesheer_s9010_jwb.png",
+  "note": "no bracelet"
+ },
+ {
+  "no": 8,
+  "outfit": "Black strappy mini dress",
+  "file": "08_blk_mini.png",
+  "whole_picture": "logs/body/start/chair_blackmini_s8601_jw.png",
+  "note": "bracelet"
+ },
+ {
+  "no": 9,
+  "outfit": "Black bralette top + mini skirt",
+  "file": "09_blk_two.png",
+  "whole_picture": "logs/body/start/chair_blacktwo_s8801_jw.png",
+  "note": "no wrist in frame"
+ },
+ {
+  "no": 10,
+  "outfit": "Black saree, gold border, solid bottom",
+  "file": "10_blk_saree_gold.png",
+  "whole_picture": "logs/body/start/r9_blacksaree_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 11,
+  "outfit": "White satin corset + mini skirt",
+  "file": "11_wht_corset.png",
+  "whole_picture": "logs/body/start/r8b_wht_corset_s9703.png",
+  "note": ""
+ },
+ {
+  "no": 12,
+  "outfit": "White wool off-shoulder knit set",
+  "file": "12_wht_wool.png",
+  "whole_picture": "logs/body/start/r9_wht_wool_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 13,
+  "outfit": "White slip dress, lace side panels",
+  "file": "13_wht_lace.png",
+  "whole_picture": "logs/body/start/r9_wht_sheer_s9802.png",
+  "note": ""
+ },
+ {
+  "no": 14,
+  "outfit": "White satin slip mini",
+  "file": "14_wht_slip.png",
+  "whole_picture": "logs/body/start/r9_wht_slip_s9800.png",
+  "note": "two bracelets"
+ },
+ {
+  "no": 15,
+  "outfit": "White satin wrap mini",
+  "file": "15_wht_wrap.png",
+  "whole_picture": "logs/body/start/chair_white_s8601_jwb.png",
+  "note": "thin bracelet; SHOWS THROUGH at chest"
+ },
+ {
+  "no": 16,
+  "outfit": "Blush pink corset dress",
+  "file": "16_pnk_corset.png",
+  "whole_picture": "logs/body/start/r9_pnk_corset_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 17,
+  "outfit": "Hot pink bralette + wrap skirt",
+  "file": "17_pnk_bralette.png",
+  "whole_picture": "logs/body/start/r5_pnk_bralette_s9000_jw.png",
+  "note": "no bracelet"
+ },
+ {
+  "no": 18,
+  "outfit": "Baby pink knit bralette + hot shorts",
+  "file": "18_pnk_wool.png",
+  "whole_picture": "logs/body/start/r12_pnk_wool2_s9973.png",
+  "note": ""
+ },
+ {
+  "no": 19,
+  "outfit": "Lavender corset top + purple skirt",
+  "file": "19_pur_corset_a.png",
+  "whole_picture": "logs/body/start/r5_pur_corset_s9000_jwbb.png",
+  "note": "diamond bracelet"
+ },
+ {
+  "no": 20,
+  "outfit": "Lavender corset top + purple skirt (second)",
+  "file": "20_pur_corset_b.png",
+  "whole_picture": "logs/body/start/r6_pur_corset_s9010_jw.png",
+  "note": "bracelet"
+ },
+ {
+  "no": 21,
+  "outfit": "Sheer purple saree, strappy blouse",
+  "file": "21_pur_saree_a.png",
+  "whole_picture": "logs/body/start/r5_pur_saree_s9000_jwbb.png",
+  "note": "diamond bracelet"
+ },
+ {
+  "no": 22,
+  "outfit": "Sheer purple saree, strappy blouse (second)",
+  "file": "22_pur_saree_b.png",
+  "whole_picture": "logs/body/start/r6_pur_saree_s9010_jwbb.png",
+  "note": "diamond bracelet"
+ },
+ {
+  "no": 23,
+  "outfit": "Red velvet lace-up corset dress",
+  "file": "23_red_corset.png",
+  "whole_picture": "logs/body/start/r9_red_corset_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 24,
+  "outfit": "Red satin bralette + skirt",
+  "file": "24_red_bralette.png",
+  "whole_picture": "logs/body/start/r9_red_bralette_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 25,
+  "outfit": "Red knit deep-V mini dress",
+  "file": "25_red_wool_a.png",
+  "whole_picture": "logs/body/start/r5_red_wool_s9000_jw.png",
+  "note": "thin gold bangle"
+ },
+ {
+  "no": 26,
+  "outfit": "Red knit deep-V mini dress (knees together)",
+  "file": "26_red_wool_b.png",
+  "whole_picture": "logs/body/start/r9_red_wool_s9803.png",
+  "note": "two bracelets"
+ },
+ {
+  "no": 27,
+  "outfit": "Red satin V-neck mini",
+  "file": "27_red_mini.png",
+  "whole_picture": "logs/body/start/r9_red_vmini_s9803.png",
+  "note": ""
+ },
+ {
+  "no": 28,
+  "outfit": "Red satin plunge mini",
+  "file": "28_red_plunge.png",
+  "whole_picture": "logs/body/start/chair_redplunge_s8801_jw.png",
+  "note": "no wrist in frame"
+ },
+ {
+  "no": 29,
+  "outfit": "Blue velvet strapless corset mini",
+  "file": "29_blue_corset.png",
+  "whole_picture": "logs/body/start/chair_bluecorset_s8801_jw.png",
+  "note": "no wrist in frame"
+ },
+ {
+  "no": 30,
+  "outfit": "Gold sequin halter mini",
+  "file": "30_gold_halter.png",
+  "whole_picture": "logs/body/start/chair_gold_s8601_jw.png",
+  "note": "bracelet"
+ }
+]

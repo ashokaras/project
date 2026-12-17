@@ -1,0 +1,495 @@
+{
+ "about": "Body-only track: finished clips for the clip player. Written by the body-only chat; the app only reads it. 704x1280, 24 fps. A clip may be played only when the picture is on its 'from' state frame and leaves it on its 'to' state frame. More clips are added as they pass the check; names of superseded clips are removed.",
+ "model": {
+  "id": "pink_knit",
+  "name": "Chanel",
+  "outfit_no": 18,
+  "picture": "logs/body/approved/18_pnk_wool.png",
+  "states": {
+   "lap": "logs/body/start/r12_pnk_wool2_s9973_vcrop.png",
+   "phone": "logs/body/start/p18_phone_iphone_E.png",
+   "selfie": "logs/body/start/p18_selfie_stint_pose.png"
+  },
+  "character": "Chanel (faceless luxury high-glam star)"
+ },
+ "clips": [
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/003_d18_pink_knit_centre_heart_a.mp4",
+   "action": "heart with both hands, at the chest",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 3)",
+   "family": "heart"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/007_d18_pink_knit_centre_heart_c.mp4",
+   "action": "heart with both hands, calm return",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 7)",
+   "family": "heart"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/008_d18_pink_knit_centre_heart_d.mp4",
+   "action": "heart with both hands, small and low",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 8)",
+   "family": "heart"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/011_d18_pink_knit_resting_sway_a.mp4",
+   "action": "resting sway, gentle",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "user 3 Dec: '11 is okay'",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/012_d18_pink_knit_hair_fix_a.mp4",
+   "action": "hair fix, comb at the shoulder",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 12)",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/023_d18_pink_knit_wave_a.mp4",
+   "action": "wave, at her side",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 23)",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/025_d18_pink_knit_hair_flip_a.mp4",
+   "action": "hair flip",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 25)",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/026_d18_pink_knit_resting_shift_a.mp4",
+   "action": "resting, weight shift",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 26)",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/027_d18_pink_knit_side_heart_try_2.mp4",
+   "action": "heart with both hands, slow and clean",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 27)",
+   "family": "heart"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/028_d18_pink_knit_side_heart_try_3.mp4",
+   "action": "heart with both hands, quick",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 28)",
+   "family": "heart"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/032_d18_pink_knit_wave_b.mp4",
+   "action": "wave, centred",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 32)",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/033_d18_pink_knit_thumbs_up_a.mp4",
+   "action": "thumbs up",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 3 Dec (No. 33)",
+   "family": "thumbs"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/036_d18_pink_knit_happy_clap_redo_1.mp4",
+   "action": "happy clap",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 4.6,
+   "note": "approved by the user 3 Dec (No. 36)",
+   "family": "clap"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/037_d18_pink_knit_hair_fix_b_ltx.mp4",
+   "action": "hair fix, leaning in",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "LTX-2.5; approved by the user 3 Dec in the R&D chat ('this is good too'); second bracelet on the combing wrist",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/038_d18_pink_knit_hair_twirl_b_ltx.mp4",
+   "action": "hair twirl",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "LTX-2.5; approved by the user 3 Dec (No. 38)",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/041_d18_pink_knit_strap_adjust_b_ltx.mp4",
+   "action": "strap adjust",
+   "family": "outfit",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "LTX-2.5; approved by the user 3 Dec (No. 41)"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/044_d18_pink_knit_necklace_adjust_b_redo_of_42.mp4",
+   "action": "necklace adjust",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 44)",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/046_d18_pink_knit_mobile_pick_up_burgundy_iphone.mp4",
+   "action": "mobile pick-up",
+   "group": "phone",
+   "from": "lap",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 46); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/047_d18_pink_knit_mobile_scroll_burgundy_iphone.mp4",
+   "action": "mobile scroll",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 47); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/048_d18_pink_knit_mobile_idle_a_burgundy_iphone.mp4",
+   "action": "mobile idle, gentle sway",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 48); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/049_d18_pink_knit_mobile_idle_b_burgundy_iphone.mp4",
+   "action": "mobile idle, quiet",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 49); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/050_d18_pink_knit_mobile_typing_burgundy_iphone.mp4",
+   "action": "mobile typing",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 50); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/051_d18_pink_knit_mobile_look_and_laugh_burgundy_iphone.mp4",
+   "action": "mobile look and laugh",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 51); her smiling lips and chin show for about a second; burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/052_d18_pink_knit_mobile_show_the_screen_burgundy_iphone.mp4",
+   "action": "mobile show the screen",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 52); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/053_d18_pink_knit_mobile_selfie_burgundy_iphone.mp4",
+   "action": "mobile selfie",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 53); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/054_d18_pink_knit_mobile_put_down_s1_burgundy_iphone.mp4",
+   "action": "mobile put-down",
+   "group": "phone",
+   "from": "phone",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 54); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/055_d18_pink_knit_mobile_put_down_s2_burgundy_iphone.mp4",
+   "action": "mobile put-down, second version",
+   "group": "phone",
+   "from": "phone",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 55); burgundy iPhone, phone state = p18_phone_iphone_E.png",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/056_d18_pink_knit_clap_on_the_beat_slow.mp4",
+   "action": "clap on the beat \u00b7 slow",
+   "group": "music",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 56)",
+   "family": "clap",
+   "tempo_asked": 85
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/057_d18_pink_knit_clap_on_the_beat_medium.mp4",
+   "action": "clap on the beat \u00b7 medium",
+   "group": "music",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.1,
+   "note": "approved by the user 4 Dec (No. 57)",
+   "family": "clap",
+   "tempo_asked": 105
+  },
+  {
+   "action": "quick happy claps",
+   "family": "clap",
+   "file": "logs/body/samples/approved/d18_pink_knit/059_d18_pink_knit_clap_on_the_beat_fast.mp4",
+   "from": "lap",
+   "group": "reaction",
+   "note": "approved by the user 4 Dec (No. 59); user 4 Dec: \"Approved, but cannot be accepted as a dance step\" - kept out of the music group",
+   "seconds": 5.1,
+   "to": "lap"
+  },
+  {
+   "action": "smooth the shorts",
+   "family": "outfit",
+   "file": "logs/body/samples/approved/d18_pink_knit/060_d18_pink_knit_smooth_the_shorts.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 60)",
+   "seconds": 5.1,
+   "to": "lap"
+  },
+  {
+   "action": "deep breath idle",
+   "family": "resting",
+   "file": "logs/body/samples/approved/d18_pink_knit/062_d18_pink_knit_deep_breath_idle.mp4",
+   "from": "lap",
+   "group": "base",
+   "note": "approved by the user 4 Dec (No. 62)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "thumbs up C",
+   "family": "thumbs",
+   "file": "logs/body/samples/approved/d18_pink_knit/063_d18_pink_knit_thumbs_up_c.mp4",
+   "from": "lap",
+   "group": "reaction",
+   "note": "approved by the user 4 Dec (No. 63); user: \"Reactions category\"",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "happy clap B",
+   "family": "clap",
+   "file": "logs/body/samples/approved/d18_pink_knit/064_d18_pink_knit_happy_clap_b.mp4",
+   "from": "lap",
+   "group": "reaction",
+   "note": "approved by the user 4 Dec (No. 64); user: \"Reactions category\"",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "hair flip",
+   "family": "hair",
+   "file": "logs/body/samples/approved/d18_pink_knit/065_d18_pink_knit_hair_flip.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 65)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "hair twirl B",
+   "family": "hair",
+   "file": "logs/body/samples/approved/d18_pink_knit/066_d18_pink_knit_hair_twirl_b.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 66)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "hair fluff B",
+   "family": "hair",
+   "file": "logs/body/samples/approved/d18_pink_knit/067_d18_pink_knit_hair_fluff_b.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 67)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "strap adjust B",
+   "family": "outfit",
+   "file": "logs/body/samples/approved/d18_pink_knit/068_d18_pink_knit_strap_adjust_b.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 68)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "necklace adjust B",
+   "family": "outfit",
+   "file": "logs/body/samples/approved/d18_pink_knit/069_d18_pink_knit_necklace_adjust_b.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 69)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "smooth the shorts B",
+   "family": "outfit",
+   "file": "logs/body/samples/approved/d18_pink_knit/070_d18_pink_knit_smooth_the_shorts_b.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 70)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "action": "hair fluff C",
+   "family": "hair",
+   "file": "logs/body/samples/approved/d18_pink_knit/073_d18_pink_knit_hair_fluff_c.mp4",
+   "from": "lap",
+   "group": "filler",
+   "note": "approved by the user 4 Dec (No. 73)",
+   "seconds": 5.0,
+   "to": "lap"
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/093_d18_pink_knit_selfie_slow_8_s_redo_of_76_77.mp4",
+   "action": "selfie, slow (lean in, angles, still pose, sit back)",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 8.0,
+   "note": "approved by the user 13 Dec (No. 93); play at most once a day (user: \"Only once in a day\")",
+   "family": "selfie",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/097_d18_pink_knit_selfie_stint_entry.mp4",
+   "action": "selfie stint entry: lean in to the selfie pose",
+   "group": "phone",
+   "from": "phone",
+   "to": "selfie",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec; selfie stint, at most once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/094_d18_pink_knit_selfie_stint_smile_and_pose.mp4",
+   "action": "selfie stint: smile and pose",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec; selfie stint, at most once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/095_d18_pink_knit_selfie_stint_check_the_photos.mp4",
+   "action": "selfie stint: check the photos",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 6.0,
+   "note": "approved by the user 13 Dec; selfie stint, at most once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/096_d18_pink_knit_selfie_stint_hair_touch_pose.mp4",
+   "action": "selfie stint: hair touch pose",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 6.0,
+   "note": "approved by the user 13 Dec; selfie stint, at most once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d18_pink_knit/098_d18_pink_knit_selfie_stint_exit.mp4",
+   "action": "selfie stint exit: sit back to the phone pose",
+   "group": "phone",
+   "from": "selfie",
+   "to": "phone",
+   "seconds": 3.0,
+   "note": "approved by the user 13 Dec; selfie stint, at most once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  }
+ ]
+}

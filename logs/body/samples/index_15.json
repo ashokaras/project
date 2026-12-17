@@ -1,0 +1,304 @@
+{
+ "about": "Body-only track: finished clips for the clip player. Written by the body-only chat; the app only reads it. 704x1280, 24 fps. A clip may be played only when the picture is on its 'from' state frame and leaves it on its 'to' state frame. More clips are added as they pass the check; names of superseded clips are removed.",
+ "model": {
+  "id": "white_satin_wrap",
+  "name": "Chanel",
+  "outfit_no": 15,
+  "picture": "logs/body/approved/15_wht_wrap.png",
+  "states": {
+   "lap": "logs/body/approved/15_wht_wrap.png",
+   "armrest": "logs/body/start/w15_armrest_pose.png",
+   "phone": "logs/body/start/w15_phone.png",
+   "selfie": "logs/body/start/w15_selfie_pose.png"
+  },
+  "character": "Chanel (faceless luxury high-glam star)"
+ },
+ "clips": [
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/078_d15_white_satin_wrap_wave.mp4",
+   "action": "wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/079_d15_white_satin_wrap_happy_clap.mp4",
+   "action": "happy clap",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec",
+   "family": "clap"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/080_d15_white_satin_wrap_hair_flip.mp4",
+   "action": "hair flip",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/081_d15_white_satin_wrap_hair_twirl.mp4",
+   "action": "hair twirl",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user 13 Dec",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/082_d15_white_satin_wrap_necklace_touch.mp4",
+   "action": "necklace touch",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 13 Dec",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/084_d15_white_satin_wrap_two_hand_wave.mp4",
+   "action": "two-hand wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 4.0,
+   "note": "approved by the user 13 Dec",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/099_d15_white_satin_wrap_hand_out_and_pause_redo_of_83.mp4",
+   "action": "hand out to the side, relaxed pause, back",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user 13 Dec (No. 99, redo of 83)",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/103_d15_white_satin_wrap_armrest_stint_entry_no_99_frames_0_56.mp4",
+   "action": "armrest stint entry: hand out to the chair arm",
+   "group": "base",
+   "from": "lap",
+   "to": "armrest",
+   "seconds": 2.4,
+   "note": "part of approved No. 99",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/100_d15_white_satin_wrap_armrest_stint_sway_and_breathe.mp4",
+   "action": "armrest stint: sway and breathe",
+   "group": "base",
+   "from": "armrest",
+   "to": "armrest",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/101_d15_white_satin_wrap_armrest_stint_finger_drum.mp4",
+   "action": "armrest stint: finger drum",
+   "group": "base",
+   "from": "armrest",
+   "to": "armrest",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/102_d15_white_satin_wrap_armrest_stint_shoulder_roll_stretch.mp4",
+   "action": "armrest stint: shoulder roll stretch",
+   "group": "base",
+   "from": "armrest",
+   "to": "armrest",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/104_d15_white_satin_wrap_armrest_stint_exit_no_99_frames_56_end.mp4",
+   "action": "armrest stint exit: hand back to the knee",
+   "group": "base",
+   "from": "armrest",
+   "to": "lap",
+   "seconds": 3.7,
+   "note": "part of approved No. 99",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/106_d15_white_satin_wrap_deep_breath.mp4",
+   "action": "deep breath idle",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/107_d15_white_satin_wrap_finger_tap_idle.mp4",
+   "action": "finger tap idle",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/108_d15_white_satin_wrap_hand_on_heart.mp4",
+   "action": "hand on heart",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "thanks"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/129_d15_white_satin_wrap_phone_stint_pick_up_the_phone_a.mp4",
+   "action": "pick up the phone (a)",
+   "group": "phone",
+   "from": "lap",
+   "to": "phone",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/130_d15_white_satin_wrap_phone_stint_pick_up_the_phone_b.mp4",
+   "action": "pick up the phone (b)",
+   "group": "phone",
+   "from": "lap",
+   "to": "phone",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/131_d15_white_satin_wrap_phone_stint_laugh_at_the_phone.mp4",
+   "action": "laugh at the phone",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/132_d15_white_satin_wrap_phone_stint_typing.mp4",
+   "action": "typing",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/133_d15_white_satin_wrap_armrest_stint_lean_back.mp4",
+   "action": "armrest stint: lean back",
+   "group": "base",
+   "from": "armrest",
+   "to": "armrest",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec",
+   "family": "armrest_stint"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/126_d15_white_satin_wrap_phone_stint_scroll.mp4",
+   "action": "phone: scroll",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/128_d15_white_satin_wrap_phone_stint_put_the_phone_down.mp4",
+   "action": "phone: put the phone down",
+   "group": "phone",
+   "from": "phone",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec",
+   "family": "mobile"
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/127_d15_white_satin_wrap_slow_8_s_selfie_selfie_stint_source.mp4",
+   "action": "slow selfie",
+   "group": "phone",
+   "from": "phone",
+   "to": "phone",
+   "seconds": 8.0,
+   "note": "approved by the user 14 Dec; once a day",
+   "family": "selfie",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/135_d15_white_satin_wrap_selfie_stint_entry_no_127_frames_0_83.mp4",
+   "action": "selfie stint entry",
+   "group": "phone",
+   "from": "phone",
+   "to": "selfie",
+   "seconds": 3.5,
+   "note": "cut of approved No. 127; once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/134_d15_white_satin_wrap_selfie_stint_smile_and_pose.mp4",
+   "action": "selfie stint: smile and pose",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 5.0,
+   "note": "approved by the user 14 Dec; once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/136_d15_white_satin_wrap_selfie_stint_exit_no_127_frames_83_end.mp4",
+   "action": "selfie stint exit",
+   "group": "phone",
+   "from": "selfie",
+   "to": "phone",
+   "seconds": 4.6,
+   "note": "cut of approved No. 127; once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/137_d15_white_satin_wrap_selfie_stint_check_the_photos.mp4",
+   "action": "selfie stint: check the photos",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec; once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  },
+  {
+   "file": "logs/body/samples/approved/d15_white_satin_wrap/138_d15_white_satin_wrap_selfie_stint_hair_touch_pose.mp4",
+   "action": "selfie stint: hair touch pose",
+   "group": "phone",
+   "from": "selfie",
+   "to": "selfie",
+   "seconds": 6.0,
+   "note": "approved by the user 14 Dec; once a day",
+   "family": "selfie_stint",
+   "once_a_day": true
+  }
+ ]
+}

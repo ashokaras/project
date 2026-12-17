@@ -1,0 +1,135 @@
+{
+ "about": "Body-only track: finished clips for the clip player. Written by the body-only chat; the app only reads it. 704x1280, 24 fps. A clip may be played only when the picture is on its 'from' state frame and leaves it on its 'to' state frame. More clips are added as they pass the check; names of superseded clips are removed.",
+ "model": {
+  "id": "gold_halter",
+  "name": "Chanel",
+  "outfit_no": 30,
+  "picture": "logs/body/approved/30_gold_halter.png",
+  "states": {
+   "lap": "logs/body/approved/30_gold_halter.png"
+  },
+  "character": "Chanel (faceless luxury high-glam star)"
+ },
+ "clips": [
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/183_d30_gold_halter_wave.mp4",
+   "action": "wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/184_d30_gold_halter_hair_flip.mp4",
+   "action": "hair flip",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/185_d30_gold_halter_hair_twirl.mp4",
+   "action": "hair twirl",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/186_d30_gold_halter_necklace_touch.mp4",
+   "action": "necklace touch",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/187_d30_gold_halter_strap_adjust.mp4",
+   "action": "strap adjust",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/188_d30_gold_halter_smooth_the_skirt.mp4",
+   "action": "smooth the skirt",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/189_d30_gold_halter_hand_on_heart.mp4",
+   "action": "hand on heart",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "thanks"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/190_d30_gold_halter_hand_out.mp4",
+   "action": "hand out and pause",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/191_d30_gold_halter_idle_sway.mp4",
+   "action": "idle sway",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/193_d30_gold_halter_finger_tap.mp4",
+   "action": "finger tap idle",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/194_d30_gold_halter_shy_wave.mp4",
+   "action": "shy wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 4.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d30_gold_halter/221_d30_gold_halter_hand_out_invitation_redo.mp4",
+   "action": "hand out and pause",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  }
+ ]
+}

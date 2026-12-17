@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+# videos and dress pictures come on the hard disk, not through git
+logs/body/samples/approved/
+logs/body/approved/*
+!logs/body/approved/index.json
+logs/stage_app.log
+logs/bodyapp/

@@ -1,0 +1,120 @@
+{
+  "about": "Body-clips app: the girls shown on the start page. Owned by the body-clips app chat. One card per girl; her dresses are swiped on the back of the card. A dress can go on stage once a clip list names it (model.outfit_no) and holds at least one 'base' clip. Never point a picture at logs/body/start/ (whole pictures with faces); the app refuses those paths anyway.",
+  "settings": {
+    "port": 7870,
+    "blend_frames": 6,
+    "jpeg_quality": 90,
+    "auto": true,
+    "filler_every_s": 30,
+    "stints": {
+      "about": "Stint (user's word, 3 Dec; logs/body/STINT.md): entry clip lap>pose, middle clips pose>pose in a mixed order, exit clip pose>lap. One per pose. Times in seconds. A pose not listed here gets every 20-30 min, 1-3 min long.",
+      "phone": {
+        "name": "Mobile stint",
+        "every_min_s": 900,
+        "every_max_s": 1200,
+        "length_min_s": 300,
+        "length_max_s": 600,
+        "why": "user's words: once in 15-20 min, 5-10 min"
+      },
+      "nails": {
+        "name": "Nail stint",
+        "every_min_s": 1200,
+        "every_max_s": 1800,
+        "length_min_s": 60,
+        "length_max_s": 180,
+        "why": "body-only chat's assumption, not the user's"
+      },
+      "selfie": {
+        "name": "Selfie stint",
+        "every_min_s": 86400,
+        "every_max_s": 86400,
+        "length_min_s": 30,
+        "length_max_s": 60,
+        "why": "user 13 Dec (via the body-only chat): selfie stint 97 entry (phone > selfie), 94-96 mixed, 98 exit (selfie > phone); at most once a day, never in the normal mix. It runs INSIDE a mobile stint. Length 30-60 s is my assumption."
+      },
+      "armrest": {
+        "name": "Armrest stint",
+        "every_min_s": 240,
+        "every_max_s": 480,
+        "length_min_s": 60,
+        "length_max_s": 180,
+        "why": "user 14 Dec (via the body-only chat): dress 15 resting stint, 103 entry (lap > armrest), 100-102 mixed, 104 exit; 'let her sit with her hands on the chair's arms and stint for some time'. Not once a day. Every 4-8 min, 1-3 min long is my assumption."
+      }
+    },
+    "daily_chance": 0.4,
+    "about_daily": "once-a-day clips (once_a_day in the clip list, or 'once a day' in its note): each mobile stint has this chance of getting one planned; never more than one a calendar day per dress; the day is kept in logs/bodyapp/daily_done.json"
+  },
+  "girls": [
+    {
+      "id": "faceless",
+      "name": "Chanel",
+      "unnamed_label": "Not named yet",
+      "about": "Faceless girl, armchair, neck down",
+      "best_outfit": 18,
+      "outfits_from": "logs/body/approved/index.json",
+      "pictures_dir": "logs/body/approved",
+      "clip_lists": [
+        "logs/body/samples/index.json",
+        "logs/body/samples/index_*.json",
+        "logs/body/samples/*/index.json",
+        "logs/bodyapp/test*/index.json"
+      ],
+      "only_ready_outfits": true,
+      "about_only_ready": "user 14 Dec: 'provide only the options that has minimum 1 video available as selectable option'. Only dresses ready for the stage (a resting lap>lap clip) are listed; others appear by themselves when their clips arrive."
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "about": "Talking and singing girl",
+      "best_outfit": 1,
+      "outfits": [
+        {
+          "no": 1,
+          "outfit": "Favourite side-swept look",
+          "picture": "logs/wardrobe/final_newface/KEEP_look_sideswept.png"
+        },
+        {
+          "no": 2,
+          "outfit": "Denim jacket",
+          "picture": "logs/wardrobe/final_newface/denimjacket_s5100_fix1.png"
+        },
+        {
+          "no": 3,
+          "outfit": "Black sheer saree",
+          "picture": "logs/wardrobe/final_newface/s_black3_s5100.png"
+        },
+        {
+          "no": 4,
+          "outfit": "Black sheer saree (second)",
+          "picture": "logs/wardrobe/final_newface/s_black3_s5101_fix1.png"
+        },
+        {
+          "no": 5,
+          "outfit": "Powder blue saree",
+          "picture": "logs/wardrobe/final_newface/s_blue_s5100.png"
+        },
+        {
+          "no": 6,
+          "outfit": "Wine red saree",
+          "picture": "logs/wardrobe/final_newface/s_wine_s5100.png"
+        },
+        {
+          "no": 7,
+          "outfit": "Pearl white saree",
+          "picture": "logs/wardrobe/final_newface/s_pearl_s5102_fix1.png"
+        },
+        {
+          "no": 8,
+          "outfit": "Lavender saree",
+          "picture": "logs/wardrobe/final_newface/s_lav_s5102.png"
+        },
+        {
+          "no": 9,
+          "outfit": "Wine nightdress",
+          "picture": "logs/wardrobe/final_newface/n_babywine_s5101.png"
+        }
+      ],
+      "clip_lists": []
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "about": "Body-only track: finished clips for the clip player. Written by the body-only chat; the app only reads it. 704x1280, 24 fps. A clip may be played only when the picture is on its 'from' state frame and leaves it on its 'to' state frame. More clips are added as they pass the check; names of superseded clips are removed.",
+ "model": {
+  "id": "black_two",
+  "name": "Chanel",
+  "outfit_no": 9,
+  "picture": "logs/body/approved/09_blk_two.png",
+  "states": {
+   "lap": "logs/body/approved/09_blk_two.png"
+  },
+  "character": "Chanel (faceless luxury high-glam star)"
+ },
+ "clips": [
+  {
+   "file": "logs/body/samples/approved/d09_black_two/207_d09_black_two_wave.mp4",
+   "action": "wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/208_d09_black_two_hair_twirl.mp4",
+   "action": "hair twirl",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/209_d09_black_two_idle_sway.mp4",
+   "action": "idle sway",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 6.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/222_d09_black_two_hair_flip.mp4",
+   "action": "hair flip",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "hair"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/223_d09_black_two_necklace_touch.mp4",
+   "action": "necklace touch",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/224_d09_black_two_strap_adjust.mp4",
+   "action": "strap adjust",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "outfit"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/225_d09_black_two_hand_on_heart.mp4",
+   "action": "hand on heart",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "thanks"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/226_d09_black_two_breathing.mp4",
+   "action": "deep breath idle",
+   "group": "base",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "resting"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/227_d09_black_two_shy_wave.mp4",
+   "action": "shy wave",
+   "group": "reaction",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 4.0,
+   "note": "approved by the user (\"179 to 182, 213 to 216, 218, 220, 183 to 191, 193, 194, 195, 221, 195 to 200, 202, 203, 205, 206, 207 to 209, 222 to 227, 210 to 212, 228 to 233, 234 - Approved\")",
+   "family": "wave"
+  },
+  {
+   "file": "logs/body/samples/approved/d09_black_two/244_d09_black_two_smooth_the_skirt.mp4",
+   "action": "smooth the skirt",
+   "group": "filler",
+   "from": "lap",
+   "to": "lap",
+   "seconds": 5.0,
+   "note": "approved by the user (\"244. 247, 248, 250- Approved\")",
+   "family": "outfit"
+  }
+ ]
+}

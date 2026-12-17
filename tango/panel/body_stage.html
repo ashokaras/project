@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tango stage</title>
+<!-- Stage, look B "Studio" (user's pick, 4 Dec). Her picture on the left, full height, NOTHING drawn over it (it may
+     be captured for the stream). Two control columns: Motions + Dance to the music | Reactions + Gifts (parked).
+     Apple Music lives in the top strip. One row per action family: name · drop-down of its versions · Go.
+     Left out on purpose (user: "Let's decide later"): the What-happened list, Now / Next chips, progress line.
+     Light: no animation loops; the app is asked for its state once a second. -->
+<style>
+  :root{--bg:#101014;--panel:#18171d;--panel2:#212027;--line:#2e2c36;--ink:#f1eef6;--dim:#9a96a8;--faint:#666274;
+        --mint:#86d6b4;--gold:#e7c17b;--rose:#ee8fae;--plum:#d9b6f0;--dark:#15131a;--warn:#f0b37e;--top:56px;--pad:14px}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden}
+  button,select,input{font:inherit;color:inherit}
+  svg{display:block}
+  button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+
+  /* ---------- top strip ---------- */
+  #top{height:var(--top);display:flex;align-items:center;gap:12px;padding:0 var(--pad);white-space:nowrap;
+    background:linear-gradient(180deg,#17161c,#121116);border-bottom:1px solid var(--line)}
+  .back{color:var(--rose);text-decoration:none;font-weight:650}
+  #who{font-weight:650;font-size:15px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  #who span{color:var(--dim);font-weight:400;font-size:13px;margin-left:6px}
+  .grow{flex:1}
+  #am{display:flex;align-items:center;gap:8px;padding:5px 8px 5px 5px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+  #am .art{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,#ee8fae,#6e5bd0);display:grid;place-items:center;color:#fff;font-size:15px;flex:none}
+  #am .t{width:150px;min-width:0}
+  #msong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650;font-size:12.5px}
+  #msub{display:block;color:var(--dim);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #msub.err{color:var(--warn)}
+  .ib{width:28px;height:28px;display:grid;place-items:center;border-radius:8px;border:1px solid var(--line);background:var(--panel2);cursor:pointer;padding:0}
+  .ib:hover{border-color:var(--rose)}
+  .ib.pp{background:var(--rose);border-color:var(--rose);color:var(--dark)}
+  .ib[aria-pressed=true]{color:var(--rose);border-color:var(--rose)}
+  .ib:disabled{opacity:.4;cursor:default}
+  #mopen{height:28px;padding:0 12px;border-radius:8px;border:0;background:var(--rose);color:var(--dark);font-weight:700;cursor:pointer}
+  #msel{height:28px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);padding:0 6px;width:128px}
+  #mvol{width:70px;accent-color:var(--rose)}
+  #am.closed .on{display:none} #am:not(.closed) #mopen{display:none}
+  #stint{display:none;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#2b2134;color:var(--plum);font-weight:600;font-size:12px}
+  #stint i{width:7px;height:7px;border-radius:50%;background:#c79bea}
+  #autobox{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--dim)}
+  #everyr{width:80px;accent-color:var(--mint)} #everyv{color:var(--ink);font-weight:600;width:30px}
+  #every{display:flex;align-items:center;gap:8px}
+  .sw{width:38px;height:21px;border-radius:999px;border:0;background:#3a3842;position:relative;cursor:pointer;padding:0}
+  .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:#fff;transition:left .15s}
+  .sw[aria-checked=true]{background:var(--mint)} .sw[aria-checked=true]::after{left:20px}
+  .clean{color:var(--ink);text-decoration:none;font-weight:600;font-size:12px;border:1px solid var(--line);padding:6px 10px;border-radius:9px}
+
+  /* ---------- her + two control columns ---------- */
+  main{--h:calc(100vh - var(--top) - 2*var(--pad));height:calc(100vh - var(--top));display:grid;
+    grid-template-columns:calc(var(--h) * 0.55) minmax(0,1fr) minmax(0,1fr);gap:var(--pad);padding:var(--pad)}
+  #mid{position:relative;height:var(--h);border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line)}
+  #mid canvas{width:100%;height:100%;display:block}
+  #load{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--dim);background:rgba(10,9,12,.7)}
+  .col{display:flex;flex-direction:column;gap:12px;min-height:0;overflow-y:auto}
+  .sec{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;flex:none}
+  .sec h2{margin:0;display:flex;align-items:center;gap:8px;padding:9px 12px;font-size:12px;font-weight:700;border-bottom:1px solid var(--line);background:var(--panel2)}
+  .sec h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--acc)}
+  .sec h2 small{margin-left:auto;font-weight:500;color:var(--faint);font-size:11px}
+  .mo{--acc:var(--mint)} .da{--acc:var(--gold)} .re{--acc:var(--rose)} .ex{--acc:var(--plum)}
+  .rows{padding:4px 8px 6px}
+  .none{color:var(--faint);padding:7px 4px 4px;font-size:12px}
+  .row{display:grid;grid-template-columns:118px minmax(0,1fr) 52px;align-items:center;gap:8px;height:33px;padding:0 4px;border-radius:8px}
+  .row:hover{background:#1e1d24}
+  .row .lab{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tag{font-size:10px;padding:1px 6px;border-radius:999px;background:#2b2134;color:var(--plum);font-weight:600;margin-left:5px}
+  .row select{height:26px;border-radius:7px;border:1px solid var(--line);background:#14131a;padding:0 6px;width:100%;min-width:0}
+  .go{width:100%;height:26px;display:grid;place-items:center;border-radius:7px;border:1px solid var(--acc);background:var(--acc);color:var(--dark);cursor:pointer;padding:0;font-weight:700;font-size:11px}
+  .go:hover{filter:brightness(1.08)}
+  .row.queued{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+  .row.queued .go{background:transparent;color:var(--acc)}
+  .row.playing .lab{color:var(--acc)}
+  .parked{opacity:.5;padding:10px 12px;color:var(--dim);font-size:12px}
+  .fill{flex:1}
+  @media (max-width:1000px){
+    html,body{height:auto;overflow:auto}
+    #top{flex-wrap:wrap;height:auto;padding:8px var(--pad)}
+    main{--h:min(680px,calc((100vw - 28px)/0.55));height:auto;grid-template-columns:1fr;justify-items:stretch}
+    #mid{width:calc(var(--h)*0.55);justify-self:center}
+    .col{overflow:visible}
+  }
+</style></head>
+<body>
+<header id="top">
+  <a class="back" href="/">‹ Models</a>
+  <div id="who">…</div>
+  <div class="grow"></div>
+  <div id="am" class="closed" aria-label="Apple Music">
+    <div class="art" aria-hidden="true">♫</div>
+    <div class="t"><span id="msong">Apple Music</span><span id="msub">Music app is closed</span></div>
+    <button id="mopen">Open Music</button>
+    <button class="ib on" id="mprev" aria-label="Previous song"><svg width="13" height="13" viewBox="0 0 16 16"><path fill="currentColor" d="M3 3h2v10H3zM14 3v10L6 8z"/></svg></button>
+    <button class="ib pp on" id="mpp" aria-label="Play or pause"></button>
+    <button class="ib on" id="mnext" aria-label="Next song"><svg width="13" height="13" viewBox="0 0 16 16"><path fill="currentColor" d="M11 3h2v10h-2zM2 3v10l8-5z"/></svg></button>
+    <select class="on" id="msel" aria-label="Play a playlist"><option value="">Playlist…</option></select>
+    <button class="ib on" id="mshuf" aria-label="Shuffle" aria-pressed="false" title="Shuffle"><svg width="13" height="13" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M2 4h3l6 8h3M2 12h3l6-8h3M12 2l2 2-2 2M12 10l2 2-2 2"/></svg></button>
+    <input class="on" id="mvol" type="range" min="0" max="100" aria-label="Music volume">
+  </div>
+  <div id="stint"><i></i><span></span></div>
+  <div id="autobox">
+    <label id="every">filler <input id="everyr" type="range" min="10" max="120" step="5" value="30" aria-label="A filler about every N seconds"><b id="everyv">30 s</b></label>
+    Auto <button class="sw" id="auto" role="switch" aria-checked="true" aria-label="Auto: she also moves by herself"></button>
+  </div>
+  <a class="clean" href="/output" target="_blank">Clean 9:16 ↗</a>
+</header>
+<main>
+  <div id="mid">
+    <canvas id="vid" width="704" height="1280" role="img" aria-label="The model on stage"></canvas>
+    <div id="load">Loading her clips…</div>
+  </div>
+  <div class="col" id="c1"></div>
+  <div class="col" id="c2"></div>
+</main>
+<script src="/body_player.js"></script>
+<script>
+const q = new URLSearchParams(location.search), girl = q.get('g'), outfit = +q.get('o');
+const $ = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+const post = (u, b) => fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b || {}) }).then(r => r.json());
+const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
+const STATE = { lap: 'Hands on lap', phone: 'Phone in hand', nails: 'Looking at her nails', armrest: 'Hands on the armrests' };
+const stateName = s => STATE[s] || cap(s);
+const PLAY = '<svg width="11" height="11" viewBox="0 0 16 16"><path fill="currentColor" d="M3 2v12l11-6z"/></svg>';
+const PAUSE = '<svg width="13" height="13" viewBox="0 0 16 16"><path fill="currentColor" d="M4 3h3v10H4zM9 3h3v10H9z"/></svg>';
+
+// User, 4 Dec: stints, hair, necklace / outfit fixes are MOTIONS; heart, clap, thumbs up are REACTIONS (apart).
+const SECTIONS = { motions: ['Motions', 'mo', 'she does these by herself too'], music: ['Dance to the music', 'da', ''],
+                   reactions: ['Reactions', 're', 'only when you press'] };
+const COL1 = ['motions', 'music'], COL2 = ['reactions'];
+const FAMILY = { sway: 'Sway', resting: 'Sway', idle: 'Sway', mobile: 'Phone', phone: 'Phone', selfie: 'Selfie', selfie_stint: 'Selfie stint', armrest_stint: 'Armrest stint', nail: 'Nails', nails: 'Nails',
+  'finger up': 'One finger', finger: 'One finger', thumbs: 'Thumbs up', hair: 'Hair', heart: 'Heart', wave: 'Wave', namaste: 'Namaste',
+  clap: 'Clap', thanks: 'Hand on heart', stretch: 'Stretch', outfit: 'Outfit fix', strap: 'Strap', necklace: 'Necklace', bracelet: 'Bracelet', legs: 'Legs',
+  swing: 'Seated swing', shimmy: 'Shoulder shimmy' };
+const famName = (f, key) => (key === 'music' && { clap: 'Clap to the beat' }[f]) || FAMILY[f] || cap(String(f).replace(/_/g, ' '));
+const MOTION_GROUPS = new Set(['base', 'fillers', 'stints']);
+const boxOf = (c, s) => (c.from !== s.rest || c.to !== s.rest || MOTION_GROUPS.has(c.group)) ? 'motions' : c.group;
+let sig = '', dragging = false, rows = [], picked = {}, lastAny = {};
+
+function section(key, list) {
+  const [title, cls, note] = SECTIONS[key] || [cap(key), 'ex', ''];
+  const b = $('div', 'sec ' + cls), h = $('h2', null, title), body = $('div', 'rows');
+  h.append($('small', null, [note, list.length ? list.length + (list.length === 1 ? ' clip' : ' clips') : ''].filter(Boolean).join(' · ')));
+  b.append(h, body);
+  if (!list.length) body.append($('div', 'none', key === 'music' ? 'No clips yet. Her moves will follow the song\'s beat.' : 'No clips yet'));
+  return [b, body];
+}
+
+function render(s) {
+  const c1 = document.getElementById('c1'), c2 = document.getElementById('c2');
+  c1.textContent = ''; c2.textContent = ''; rows = [];
+  const known = new Set([...COL1, ...COL2]);
+  const extra = [...new Set(s.clips.map(c => boxOf(c, s)))].filter(g => !known.has(g));
+  const put = (col, keys) => keys.forEach(key => {
+    const list = s.clips.filter(c => boxOf(c, s) === key);
+    const [b, body] = section(key, list);
+    for (const fam of [...new Set(list.map(c => c.family))]) {
+      const clips = list.filter(c => c.family === fam), k = key + '/' + fam;
+      const stint = clips.some(c => c.from !== s.rest || c.to !== s.rest);
+      const name = famName(fam, key), row = $('div', 'row'), lab = $('span', 'lab', name), sel = $('select'), go = $('button', 'go');
+      if (stint) lab.append($('span', 'tag', 'stint'));
+      // user, 13 Dec: "Only once in a day" — never in the mix; the app plays it at most once a day by itself
+      if (clips.some(c => c.once_a_day)) { const t = $('span', 'tag', '1× a day'); t.title = 'never in the normal mix; she does it by herself at most once a day'; lab.append(t); }
+      sel.setAttribute('aria-label', name + ': which one'); go.setAttribute('aria-label', 'Play ' + name);
+      // "Any" never picks a stint's entry or exit (pick-up, put-down): those only play on the way in or out
+      const anyPool = clips.filter(c => c.from === c.to).length ? clips.filter(c => c.from === c.to) : clips;
+      if (anyPool.length > 1) sel.append(new Option(`Any of the ${anyPool.length}`, 'any'));
+      clips.forEach(c => {
+        let t = (c.no ? c.no + ' · ' : '') + cap(c.label || c.action);
+        if (c.to !== c.from) t += ' (' + stateName(c.from).toLowerCase() + ' → ' + stateName(c.to).toLowerCase() + ')';
+        const o = new Option(t, c.id); o.title = (c.seconds.toFixed(1) + ' s') + (c.note ? ' · ' + c.note : ''); sel.append(o);
+      });
+      if (picked[k] && [...sel.options].some(o => o.value === picked[k])) sel.value = picked[k];
+      sel.onchange = () => { picked[k] = sel.value; tick(); };
+      go.onclick = () => {
+        let id = sel.value;
+        if (id === 'any') { const pool = anyPool.filter(c => c.id !== lastAny[k]); id = pool[Math.floor(Math.random() * pool.length)].id; lastAny[k] = id; }
+        post('/api/press', { clip: id }).then(tick);
+      };
+      row.append(lab, sel, go); body.append(row);
+      go.innerHTML = PLAY;
+      rows.push({ row, sel, go, ids: clips.map(c => c.id), state: '', name });
+    }
+    col.append(b);
+  });
+  put(c1, [...COL1, ...extra]);
+  put(c2, COL2);
+  c2.append($('div', 'fill'));
+  const gift = $('div', 'sec'); gift.append($('div', 'parked', '🎁 Gifts — parked for now')); c2.append(gift);
+}
+
+function update(s) {
+  const who = document.getElementById('who'); who.textContent = s.name || s.unnamed_label;
+  who.append($('span', null, 'dress ' + s.outfit_no)); who.title = s.outfit || '';
+  const st = document.getElementById('stint');            // shown only while a stint runs
+  st.style.display = s.stint ? 'flex' : 'none';
+  if (s.stint) st.lastChild.textContent = s.stint.inner ? s.stint.inner.name + ' · ' + Math.max(1, s.stint.inner.left_s) + ' s left'
+                                                     : s.stint.name + ' · ' + Math.max(1, Math.round(s.stint.left_s / 60)) + ' min left';
+  document.getElementById('auto').setAttribute('aria-checked', s.auto);
+  if (!dragging) { document.getElementById('everyr').value = s.filler_every; document.getElementById('everyv').textContent = Math.round(s.filler_every) + ' s'; }
+  document.getElementById('every').style.opacity = s.auto ? 1 : .4;
+  const ld = document.getElementById('load');
+  ld.style.display = s.now ? 'none' : 'flex';
+  ld.textContent = s.loading ? 'Loading her clips…' : (s.problems.length ? 'No sway clip could be played: ' + s.problems.join('; ') : 'Waiting for her sway clip…');
+  const k = JSON.stringify(s.clips) + s.rest;
+  if (k !== sig) { sig = k; render(s); }
+  for (const r of rows) {
+    const playing = s.now && r.ids.includes(s.now.id);
+    const qi = s.queue.findIndex(c => r.ids.includes(c.id)), chosenQueued = s.queue.some(c => c.id === r.sel.value);
+    r.row.classList.toggle('playing', !!playing); r.row.classList.toggle('queued', qi >= 0);
+    const want = chosenQueued ? 'Cancel' : (qi >= 0 ? (qi === 0 ? 'Next' : 'No. ' + (qi + 1)) : '');
+    if (want !== r.state) {
+      r.state = want; if (want) r.go.textContent = want; else r.go.innerHTML = PLAY;
+      r.go.setAttribute('aria-label', (want === 'Cancel' ? 'Cancel ' : want ? want + ': ' : 'Play ') + r.name);
+    }
+    r.go.title = chosenQueued ? 'Take it off the waiting list' : 'Plays when the running clip ends';
+  }
+}
+
+// ---- Apple Music: drives the Music app on this Mac (sound comes from Music itself); never opens it unasked
+let mBusy = false, mVolDrag = false, mLists = null, mRunning = false;
+const am = document.getElementById('am'), msub = document.getElementById('msub');
+async function act(action, value) {
+  if (mBusy) return; mBusy = true; msub.classList.remove('err');
+  try { const r = await post('/api/music', { action, value: value == null ? null : String(value) }); if (!r.ok) { msub.textContent = r.why || 'Music refused'; msub.classList.add('err'); } }
+  catch (e) { msub.textContent = 'The app did not answer.'; msub.classList.add('err'); }
+  mBusy = false; setTimeout(musicTick, 400);
+}
+document.getElementById('mopen').onclick = () => act('open');
+document.getElementById('mpp').onclick = () => act('playpause');
+document.getElementById('mprev').onclick = () => act('previous');
+document.getElementById('mnext').onclick = () => act('next');
+const msel = document.getElementById('msel');
+msel.onchange = () => { if (msel.value) act('playlist', msel.value); };
+const mvol = document.getElementById('mvol');
+mvol.oninput = () => { mVolDrag = true; }; mvol.onchange = () => act('volume', mvol.value).then(() => { mVolDrag = false; });
+const mshuf = document.getElementById('mshuf');
+mshuf.onclick = () => act('shuffle', mshuf.getAttribute('aria-pressed') !== 'true');
+async function loadLists() {
+  if (mLists) return; mLists = 'loading';
+  try {
+    const r = await (await fetch('/api/music/playlists')).json();
+    if (!r.ok) { mLists = null; return; }
+    mLists = r.playlists; r.playlists.forEach(n => msel.append(new Option(n, n)));
+    if (!r.playlists.length) msel.options[0].text = 'No playlists';
+  } catch (e) { mLists = null; }
+}
+async function musicTick() {
+  if (mBusy) return;
+  let m; try { m = await (await fetch('/api/music')).json(); } catch (e) { return; }
+  if (m.unsupported) { am.hidden = true; return; }      // not a Mac (Windows copy): no Apple Music box
+  mRunning = !!m.running; am.classList.toggle('closed', !mRunning);
+  const song = document.getElementById('msong'), pp = document.getElementById('mpp');
+  if (!mRunning) { song.textContent = 'Apple Music'; if (!msub.classList.contains('err')) msub.textContent = 'Music app is closed'; return; }
+  if (m.error) { msub.textContent = m.error; msub.classList.add('err'); return; }
+  msub.classList.remove('err');
+  song.textContent = m.song || 'Nothing chosen yet';
+  msub.textContent = [m.artist, m.playlist].filter(Boolean).join(' · ') || 'Choose a playlist';
+  pp.innerHTML = m.state === 'playing' ? PAUSE : PLAY; pp.setAttribute('aria-label', m.state === 'playing' ? 'Pause' : 'Play');
+  if (!mVolDrag) mvol.value = m.volume;
+  mshuf.setAttribute('aria-pressed', !!m.shuffle);
+  if (m.playlist && [...msel.options].some(o => o.value === m.playlist)) msel.value = m.playlist;
+  loadLists();
+}
+musicTick(); setInterval(musicTick, 2500);
+
+let busy = false;
+async function tick() { if (busy) return; busy = true; try { update(await (await fetch('/api/status')).json()); } catch (e) {} busy = false; }
+document.getElementById('auto').onclick = e => post('/api/auto', { on: e.currentTarget.getAttribute('aria-checked') !== 'true' }).then(tick);
+const r = document.getElementById('everyr');
+r.oninput = () => { dragging = true; document.getElementById('everyv').textContent = r.value + ' s'; };
+r.onchange = () => post('/api/filler_every', { seconds: +r.value }).then(() => { dragging = false; tick(); });
+
+// every 3 s tell the app what this page really shows (for checking each browser the same way)
+const RID = Math.random().toString(36).slice(2, 8);
+setInterval(() => {
+  if (!window.player) return;
+  const c = document.getElementById('vid'), st = window.player.stats, mr = document.getElementById('mid').getBoundingClientRect();
+  let bright = -1;
+  try { const t = document.createElement('canvas'); t.width = 16; t.height = 28; const x = t.getContext('2d'); x.drawImage(c, 0, 0, 16, 28);
+        const d = x.getImageData(0, 0, 16, 28).data; let s = 0; for (let i = 0; i < d.length; i += 4) s += d[i] + d[i + 1] + d[i + 2]; bright = Math.round(s / (d.length / 4) / 3); } catch (e) {}
+  const g = [...st.gaps].sort((a, b) => a - b), top = document.getElementById('top');
+  post('/api/report', { id: RID, page: 'stage', ua: navigator.userAgent.replace(/.*(Version\/[\d.]+ Safari|Chrome\/[\d.]+|Firefox\/[\d.]+).*/, '$1'), visible: document.visibilityState,
+    shown: st.shown, skipped: st.skipped, errors: st.errors, medianGapMs: Math.round(g[g.length >> 1] || 0), over100: g.filter(v => v > 100).length, maxGapMs: Math.round(st.maxGapMs),
+    brightness: bright, vw: innerWidth, vh: innerHeight, mid: [Math.round(mr.left), Math.round(mr.top), Math.round(mr.width), Math.round(mr.height)],
+    rows: document.querySelectorAll('.row').length,
+    scrolls: ['c1', 'c2'].map(i => { const e = document.getElementById(i); return e.scrollHeight > e.clientHeight + 1; }).concat(document.documentElement.scrollHeight > innerHeight + 1),
+    topOverflow: top.scrollWidth > top.clientWidth + 1,
+    rowH: Math.round((document.querySelector('.row') || document.body).getBoundingClientRect().height), overPicture: document.getElementById('mid').innerText.trim() }).catch(() => {});
+}, 3000);
+(async () => {
+  const res = await post('/api/select', { girl, outfit });
+  if (!res.ok) { const ld = document.getElementById('load'); ld.style.display = 'flex'; ld.innerHTML = ''; ld.append('This dress cannot go on stage: ' + (res.why || 'unknown') + '. '); const a = $('a', null, 'Back to the models'); a.href = '/'; a.style.color = 'var(--rose)'; ld.append(a); return; }
+  window.player = tangoPlayer(document.getElementById('vid'), '/frame');
+  tick(); setInterval(tick, 1000);
+})();
+</script>
+</body></html>
