@@ -16,6 +16,9 @@ if not exist ".venv\Scripts\python.exe" goto no_python
 ".venv\Scripts\python.exe" -m pip install --upgrade pip
 ".venv\Scripts\python.exe" -m pip install -r requirements.txt
 if errorlevel 1 goto install_failed
+rem a "Chanel Stage" shortcut on the Desktop, so the stage opens like an app from now on
+powershell -NoProfile -Command "$s=(New-Object -ComObject WScript.Shell).CreateShortcut([Environment]::GetFolderPath('Desktop')+'\Chanel Stage.lnk'); $s.TargetPath='%~dp0Start Stage.bat'; $s.WorkingDirectory='%~dp0'; $s.WindowStyle=7; $s.Save()"
+echo A "Chanel Stage" shortcut is now on the Desktop.
 
 :check_clips
 if not exist "logs\body\samples\approved" goto no_clips
